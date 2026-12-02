@@ -3705,14 +3705,6 @@
     "memo": "YOUTUBE @Crunchyroll Presents"
   },
   {
-    "id": "emwn27e02skf",
-    "date": "2026-12-01",
-    "title": "영상통화 팬사인회",
-    "type": "영상통화 팬사인회",
-    "members": [],
-    "memo": ""
-  },
-  {
     "id": "emx4r8wvu8tc",
     "date": "2026-12-01",
     "title": "아이돌 테이블 EP.9",
@@ -3722,6 +3714,14 @@
       "에이나"
     ],
     "memo": ""
+  },
+  {
+    "id": "emwn27e02skf",
+    "date": "2026-12-01",
+    "title": "영상통화 팬사인회",
+    "type": "영상통화 팬사인회",
+    "members": [],
+    "memo": "중국"
   },
   {
     "id": "j-2026-12-03-0",
